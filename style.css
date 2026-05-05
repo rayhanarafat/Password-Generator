@@ -45,11 +45,13 @@ body, * {
     width: 100%;
 }
 
-#resultOne , #resultTwo {
+#result_one , #result_two {
     width: 50%;
     text-align: center;
     padding: 10px 40px;
     color: var(--primary-color);
     background-color: #273547;
     border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
 }

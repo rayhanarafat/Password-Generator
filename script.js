@@ -51,3 +51,12 @@ function generatePass(){
 
 
 
+resultOne.addEventListener("click", () => {
+  navigator.clipboard.writeText(newPassOne)
+  alert("Password Copied")
+})
+
+resultTwo.addEventListener("click", () => {
+  navigator.clipboard.writeText(newPassTwo);
+  alert("Password copied!");
+});
